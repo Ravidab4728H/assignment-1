@@ -1,0 +1,185 @@
+
+<!--
+Section Name: Your College Section
+Project Name: Personal Portfolio
+Page Name: index.html
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav aria-label="Main Navigation">
+            <a href="#about">About</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <h2>Welcome to My Portfolio</h2>
+
+            <img src="images/profile.jpg"
+                 alt="My profile photograph"
+                 width="150">
+
+            <h2>Your Name</h2>
+            <p>B.Tech Cyber Security Student</p>
+        </section>
+
+        <hr>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am a first-semester B.Tech Cyber Security
+                student. I am interested in programming,
+                web development and cyber security.
+                I enjoy learning new technologies and
+                creating innovative projects.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <ul>
+                <li>
+                    <strong>Portfolio Website:</strong>
+                    A personal website created using HTML.
+                </li>
+
+                <li>
+                    <strong>Stream X:</strong>
+                    An OTT application prototype designed
+                    using Figma.
+                </li>
+
+                <li>
+                    <strong>Expense Tracker:</strong>
+                    A Python program for managing daily
+                    expenses.
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>My Technical Skills</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Learning Level</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>Python</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>Figma</td>
+                        <td>Beginner</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#contact" method="get">
+
+                <label for="name">Name:</label>
+                <br>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <br>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="30"
+                          placeholder="Enter your message"
+                          required></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        <a href="#hero">Back to Top</a>
+    </footer>
+
+</body>
+</html>
+
